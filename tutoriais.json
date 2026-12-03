@@ -25,5 +25,14 @@
     "botao": "ABRIR DOCUMENTO",
     "status": "ativo",
     "palavras_chave": "pós-doc, pós-doutorado, pop, capgpq"
+  },
+  {
+    "ppg": "Geral",
+    "titulo": "Guia do Sistema de Gestão de PPGs",
+    "descricao": "",
+    "link": "https://claude.ai/artifact/AA6dC7wa9DDnG6zTq23Q1d#como-funciona",
+    "botao": "ABRIR DOCUMENTO",
+    "status": "ativo",
+    "palavras_chave": "manual, guia do usuario, rotina, bancas"
   }
 ]
