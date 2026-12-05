@@ -30,9 +30,18 @@
     "ppg": "Geral",
     "titulo": "Guia do Sistema de Gestão de PPGs",
     "descricao": "",
-    "link": "https://claude.ai/artifact/AA6dC7wa9DDnG6zTq23Q1d#como-funciona",
+    "link": "https://claude.ai/artifact/AA6dC7wa9DDnG6zTq23Q1d",
     "botao": "ABRIR DOCUMENTO",
     "status": "ativo",
-    "palavras_chave": "manual, guia do usuario, rotina, bancas"
+    "palavras_chave": "manual, guia do usuario, gestão, rotina, bancas"
+  },
+  {
+    "ppg": "Geral",
+    "titulo": "Guia de implantação do Sistema de Gestão de PPGs",
+    "descricao": "",
+    "link": "https://claude.ai/artifact/HjxSurpNWgctBaUTsNdrvn",
+    "botao": "ABRIR DOCUMENTO",
+    "status": "ativo",
+    "palavras_chave": "manual, guia de implantação, gestão, bancas"
   }
 ]
