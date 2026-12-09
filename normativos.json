@@ -1,9 +1,18 @@
 [
   {
     "ppg": "Educação",
-    "titulo": "Regimento Interno PPGE",
-    "descricao": "Regimento interno do PPGE, versão 31/07/2025.",
+    "titulo": "Regimento Interno PPGE - 2025",
+    "descricao": "Regimento interno do PPGE 2025, versão 31/07/2025.",
     "link": "https://drive.google.com/file/d/1Q8AKjdnGYqYX1JR1oUkw2depAC88uxm1/view?usp=drive_link",
+    "botao": "ABRIR DOCUMENTO",
+    "status": "inativo",
+    "palavras_chave": "regimento, regulamento, educação"
+  },
+  {
+    "ppg": "Educação",
+    "titulo": "Regimento Interno PPGE - 2026",
+    "descricao": "Regimento interno do PPGE 2026.",
+    "link": "https://drive.google.com/file/d/1vPlZLN7h06U1HMBSOpuDFuapu5yZFB1O/view",
     "botao": "ABRIR DOCUMENTO",
     "status": "ativo",
     "palavras_chave": "regimento, regulamento, educação"
